@@ -3,15 +3,19 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>StegoLabs is now Neuron4</title>
+    <title>Page not found — StegoLabs</title>
     <meta name="robots" content="noindex">
     <script>
-      // Old addresses: /stegoapp goes to StegoApp, everything else to Neuron4.
-      location.replace(/^\/stegoapp(\/|$)/i.test(location.pathname) ? "https://stego.app/" : "https://neuron4.com/");
+      // Old address of StegoApp.
+      if (/^\/stegoapp(\/|$)/i.test(location.pathname)) location.replace("https://stego.app/");
     </script>
-    <meta http-equiv="refresh" content="1; url=https://neuron4.com/">
+    <link rel="stylesheet" href="/styles.css">
   </head>
   <body>
-    <p>StegoLabs is now part of <a href="https://neuron4.com/">Neuron4</a>. StegoApp is at <a href="https://stego.app/">stego.app</a>.</p>
+    <header class="wrap"><a class="brand" href="/" aria-label="StegoLabs home"><svg aria-hidden="true" viewBox="0 0 23 23" width="23" height="23" xmlns="http://www.w3.org/2000/svg"><g shape-rendering="crispEdges"><rect x="0" y="0" width="5" height="5" fill="#111827"></rect><rect x="6" y="0" width="5" height="5" fill="#d1d5db"></rect><rect x="12" y="0" width="5" height="5" fill="#111827"></rect><rect x="18" y="0" width="5" height="5" fill="#d1d5db"></rect><rect x="0" y="6" width="5" height="5" fill="#d1d5db"></rect><rect x="6" y="6" width="5" height="5" fill="#111827"></rect><rect x="12" y="6" width="5" height="5" fill="#f97316"></rect><rect x="18" y="6" width="5" height="5" fill="#111827"></rect><rect x="0" y="12" width="5" height="5" fill="#111827"></rect><rect x="6" y="12" width="5" height="5" fill="#d1d5db"></rect><rect x="12" y="12" width="5" height="5" fill="#111827"></rect><rect x="18" y="12" width="5" height="5" fill="#d1d5db"></rect><rect x="0" y="18" width="5" height="5" fill="#d1d5db"></rect><rect x="6" y="18" width="5" height="5" fill="#111827"></rect><rect x="12" y="18" width="5" height="5" fill="#d1d5db"></rect><rect x="18" y="18" width="5" height="5" fill="#111827"></rect></g></svg>StegoLabs</a></header>
+    <main class="wrap hero">
+      <h1>Page not found</h1>
+      <p class="intro">It may have moved. All our tools are on the <a href="/">StegoLabs home page</a>.</p>
+    </main>
   </body>
 </html>

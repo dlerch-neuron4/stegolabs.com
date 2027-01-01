@@ -1,0 +1,13 @@
+# StegoLabs
+
+> Laboratory of Neuron4 for steganography and digital watermarking. It makes tools that hide data in images, detect it, mark files and remove hidden data.
+
+## Tools
+
+- [StegoScan](https://stegoscan.com/): detects messages hidden in JPEG and PNG images, in the browser.
+- [HStego](https://hstego.com/): hides text or files in PNG and JPEG images with a password, in the browser.
+- [Image Sanitizer](https://sanitizer.stegolabs.com/): shows and removes metadata and hidden data from images, in the browser.
+- [Invisible Marks](https://invisible-marks.com/): gives each copy of an image, PDF or video an invisible identifier.
+- [StegoApp](https://stego.app/): hides messages in pictures that are shared on social networks. Web and Android.
+
+Contact: info@neuron4.com
